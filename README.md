@@ -1,4 +1,4 @@
-# Cop Survivor
+# hunting frenzy
 
 ![Python](https://img.shields.io/badge/Python-3.x-blue)
 ![Pygame](https://img.shields.io/badge/Pygame-2.x-green)
